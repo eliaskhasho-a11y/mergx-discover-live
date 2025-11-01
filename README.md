@@ -1,1 +1,1 @@
-# mergx-discover-live
+# MergX Discover Live — V4 (Realtime + AI)\n\n## Miljövariabler (Vercel)\nNEXT_PUBLIC_FIREBASE_API_KEY\nNEXT_PUBLIC_FIREBASE_AUTH_DOMAIN\nNEXT_PUBLIC_FIREBASE_PROJECT_ID\nNEXT_PUBLIC_FIREBASE_STORAGE_BUCKET\nNEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID\nNEXT_PUBLIC_FIREBASE_APP_ID\n\n## Firestore\nSamling: trends. Skriv via /sources eller Firebase Console.\n\n## Kör\n```\nnpm i\nnpm run dev\n```\n\n## Deploy\nImportera projektet till Vercel. Öppna /discover.\n
